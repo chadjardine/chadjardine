@@ -14,6 +14,7 @@ The test I hold these to is whether someone else can run them and get a defensib
 | **[seo-audit-skill](https://github.com/chadjardine/seo-audit-skill)** | A real SEO audit — Ahrefs plus a live crawl — with claim verification before anything reaches the report, and a document builder at the end. |
 | **[marketing-copy-skills](https://github.com/chadjardine/marketing-copy-skills)** | Long-form direct-response advertorials, and a writing skill that strips AI-slop patterns out of a draft without flattening the voice. |
 | **[claude-working-skills](https://github.com/chadjardine/claude-working-skills)** | Not domain skills. First-principles problem deconstruction, token-cost discipline, and session handoffs that survive switching tools. |
+| **[nonfiction-research-vault](https://github.com/chadjardine/nonfiction-research-vault)** | A research system for writing nonfiction with AI: an Obsidian vault structure, working rules, and skills that keep every claim tied to its source. |
 
 ## What I think the interesting part is
 
@@ -26,19 +27,3 @@ That's most of what these skills actually encode. The frameworks inside them are
 Everything here is MIT licensed. Take it, fork it, tell me where it broke.
 
 These skills are extracted from client work, so they've been deliberately stripped of anything client-identifying, and any brand palettes are neutral placeholders meant to be replaced with your own. If a design token or a logo slot looks like a stub, it is one — by design.
-
----
-
-<!--
-TODO before publishing — items I can't fill in for you:
-
-1. GitHub profile fields (Settings → Public profile): bio, company, location,
-   website, LinkedIn/X links. Ben's profile does this well; yours is empty.
-2. Replace the opening line if "Marketing leadership, built as software" isn't
-   how you'd put it. Your call, and it sets the tone for everything below.
-3. Consider adding: a sentence on where you work and what you do there, if you
-   want this to function as a resume rather than a portfolio.
-4. Pin the four repos on your profile (Customize your pins) in this order:
-   marketing-strategy-sprint, seo-audit-skill, marketing-copy-skills,
-   claude-working-skills.
--->
